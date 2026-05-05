@@ -387,6 +387,22 @@ const SCHEMAS: {
           },
         },
       },
+      select_searchable: {
+        name: "Select (Searchable)",
+        selector: {
+          select: {
+            searchable: true,
+            options: [
+              "Option 1",
+              "Option 2",
+              "Option 3",
+              "Option 4",
+              "Option 5",
+              "Option 6",
+            ],
+          },
+        },
+      },
       icon: { name: "Icon", selector: { icon: {} } },
       media: { name: "Media", selector: { media: {} } },
       location: { name: "Location", selector: { location: {} } },

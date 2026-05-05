@@ -228,6 +228,21 @@ export class HaSelectSelector extends LitElement {
       `;
     }
 
+    if (this.selector.select?.searchable && this._mode === "dropdown") {
+      return html`
+        <ha-generic-picker
+          .hass=${this.hass}
+          .label=${this.label}
+          .helper=${this.helper}
+          .disabled=${this.disabled}
+          .required=${this.required}
+          .getItems=${this._getItems(options)}
+          .value=${typeof this.value === "string" ? this.value : undefined}
+          @value-changed=${this._comboBoxValueChanged}
+        ></ha-generic-picker>
+      `;
+    }
+
     return html`
       <ha-select
         .label=${this.label ?? ""}

@@ -466,6 +466,7 @@ export interface SelectSelector {
   select: {
     multiple?: boolean;
     custom_value?: boolean;
+    searchable?: boolean;
     mode?: "list" | "dropdown" | "box";
     options: readonly string[] | readonly SelectOption[];
     translation_key?: string;
